@@ -1,0 +1,42 @@
+name: voice_chat_app
+description: "A new Flutter project."
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ===== الأساسيات =====
+  permission_handler: ^11.0.1          # لإدارة أذونات المايكروفون والملفات
+  provider: ^6.1.1                    # لإدارة الحالة (State Management) - بسيط وقوي
+  intl: ^0.18.0                      # لتنسيق التواريخ في المحادثات
+
+  # ===== المحادثات النصية (Stream Core فقط - بدون UI) =====
+  stream_chat_flutter_core: ^8.0.0    # الـ Core package بدون واجهات جاهزة [citation:1][citation:4]
+
+  # ===== الدردشة الصوتية (Agora) =====
+  agora_rtc_engine: ^6.3.0           # أحدث إصدار من Agora للمكالمات الصوتية [citation:2][citation:8]
+  
+  # ===== WebSocket للتواصل مع السيرفر الخاص بنا =====
+  web_socket_channel: ^2.4.0         # لإرسال واستقبال الإشارات (Signal) [citation:3]
+
+  # ===== للتعامل مع الصوت =====
+  audioplayers: ^5.2.1              # لتشغيل أصوات الـ ringtone والإشعارات
+
+  # ===== للتعامل مع الصور والملفات =====
+  image_picker: ^1.0.5              # لاختيار الصور من المعرض
+
+  firebase_database: ^10.3.8
+
+  connectivity_plus: ^5.0.2
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
